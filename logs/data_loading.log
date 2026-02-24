@@ -1,0 +1,49 @@
+2026-02-24 08:49:33,595-INFO-Loyiha boshlandi
+2026-02-24 08:51:29,761-INFO-Loyiha boshlandi
+2026-02-24 08:51:35,548-ERROR-\U0001f525Web scraping qilishda xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\1413830026.py", line 73, in <module>
+    season_df = scrape_epl_season(year)
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\1413830026.py", line 23, in scrape_epl_season
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Too many requests. Please respect our robot policy https://w.wiki/4wJS. (dd12474) for url: https://en.wikipedia.org/wiki/2014%E2%80%9315_Premier_League
+2026-02-24 08:53:11,327-ERROR-\U0001f525Web scraping qilishda xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\102625885.py", line 75, in <module>
+    time.sleep(2)
+    ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?
+2026-02-24 08:53:39,444-ERROR-\U0001f525Web scraping qilishda xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\1819639011.py", line 73, in <module>
+    season_df = scrape_epl_season(year)
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\1819639011.py", line 23, in scrape_epl_season
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Too many requests. Please respect our robot policy https://w.wiki/4wJS. (dd12474) for url: https://en.wikipedia.org/wiki/2014%E2%80%9315_Premier_League
+2026-02-24 08:56:33,773-ERROR-Web scraping qilishda xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\4271021519.py", line 73, in <module>
+    season_df = scrape_epl_season(year)
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\4271021519.py", line 23, in scrape_epl_season
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Too many requests. Please respect our robot policy https://w.wiki/4wJS. (dd12474) for url: https://en.wikipedia.org/wiki/2014%E2%80%9315_Premier_League
+2026-02-24 08:56:54,591-INFO-Loyiha boshlandi
+2026-02-24 08:56:55,355-ERROR-Web scraping qilishda xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\2858751637.py", line 73, in <module>
+    season_df = scrape_epl_season(year)
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_55004\2858751637.py", line 23, in scrape_epl_season
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Too many requests. Please respect our robot policy https://w.wiki/4wJS. (dd12474) for url: https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League

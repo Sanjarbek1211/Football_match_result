@@ -1,0 +1,95 @@
+2026-02-24 09:00:53,754-INFO-Loyiha boshlandi
+2026-02-24 09:01:18,027-ERROR-\U0001f525 Dataset yuklashda kutilmagan xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_64284\805371370.py", line 2, in <module>
+    df = pd.read_csv("D:\Python course\5-oy\Project1\data\raw\FR_raw.csv")
+         ^^
+NameError: name 'pd' is not defined. Did you mean: 'id'?
+2026-02-24 09:01:45,829-ERROR-\U0001f525 Dataset yuklashda kutilmagan xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_64284\805371370.py", line 2, in <module>
+    df = pd.read_csv("D:\Python course\5-oy\Project1\data\raw\FR_raw.csv")
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+OSError: [Errno 22] Invalid argument: 'D:\\Python course\x05-oy\\Project1\\data\raw\\FR_raw.csv'
+2026-02-24 09:02:20,857-INFO-Loyiha boshlandi
+2026-02-24 09:02:58,964-ERROR-\U0001f525 Dataset yuklashda kutilmagan xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_68800\2528621269.py", line 2, in <module>
+    df = pd.read_csv("/D:\Python course\5-oy\Project1\data\raw\FR_raw.csv")
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+OSError: [Errno 22] Invalid argument: '/D:\\Python course\x05-oy\\Project1\\data\raw\\FR_raw.csv'
+2026-02-24 09:03:48,908-ERROR-\U0001f525 Dataset yuklashda kutilmagan xato!
+Traceback (most recent call last):
+  File "C:\Users\sqq170\AppData\Local\Temp\ipykernel_68800\805371370.py", line 2, in <module>
+    df = pd.read_csv("D:\Python course\5-oy\Project1\data\raw\FR_raw.csv")
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "d:\Python course\5-oy\Project1\myenv\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+OSError: [Errno 22] Invalid argument: 'D:\\Python course\x05-oy\\Project1\\data\raw\\FR_raw.csv'
+2026-02-24 09:04:35,640-INFO-\u2705 Dataset yuklandi: (5320, 7)
+2026-02-24 09:08:46,481-INFO-Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-24 09:08:46,568-INFO-Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
